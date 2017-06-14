@@ -1,16 +1,13 @@
 Hello dear bubbers! We have been absent for quite a while, but good things worth the wait! First of all, we would like to thank again our speakers Xavi Gimenez (@xavigimenez), Oscar Reina (@singlecoated) and Xavi Blanch (@xavi_b) for their enthusiastic collaboration; without them, BUB#2 wouldn’t have been possible (at all!). Thanks a lot guys!
- 
-BUB#2 started with an icebreaker game that consisted on drawing  a pictionary of our study fields. For most of us, it had been a long time since we tried to draw something seriously, so the results were kinda... ‘heterogeneous’.
- 
 
- 
- 
+BUB#2 started with an icebreaker game that consisted on drawing  a pictionary of our study fields. For most of us, it had been a long time since we tried to draw something seriously, so the results were kinda... ‘heterogeneous’.
+
 Next, Xavi Blanch introduced us into the world of infography. He told us about the essentials of design and gave us very useful guides to be able to explain our story efficiently, to understand human perception and cognition for a more effective visual communication, and to make sure we succeed in the complex business of hotdogs cuisine! ;^D 
  
 
- 
 You will be able to come back to Xavi’s presentation as many times as you need through this link: https://github.com/bubhub/BUB2/blob/master/xaviblanch_presentation.pdf
  
+
 After Xavi’s introduction, Óscar brought us into the intersection of arts and science. Yes, that territory that everyone suspects that exists but no-one knows how to put a feet on it. Óscar used one of his passions, photography, to teach us about graphics semiology and the art of encoding and decoding variables. You can find his inspiring presentation in his Git repository: https://github.com/singlecoated/Ways-of-Seeing
  
  
