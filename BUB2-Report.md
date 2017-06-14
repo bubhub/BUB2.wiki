@@ -21,7 +21,10 @@ Then we asked the participants to come back to their pictionaries and improve th
 
  
 After that, we took breath  and we got immersed into the grammar of graphics, 3D plotting and interactive graphics. Xavi Giménez gave us a masterclass on the fundamentals and the future perspectives in these disciplines, and he discussed good and bad practices in visual communication. Some of the bad ones… were actually really bad ;^D 
- 
+
+![](https://github.com/bubhub/BUB2/blob/master/photos_event/IMG-20170315-WA0006.jpg)
+
+
 Xavi has documented all the material he used in this repository: https://github.com/XavierGimenez/bub-unseminar-dataviz, where, apart from the presentation, we can also find the list of bibliographic resources he recommended us or the links to those interactive figures that we all loved.
  
 
