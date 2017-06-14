@@ -31,7 +31,7 @@ Xavi has documented all the material he used in this repository: https://github.
  
 And finally, the participants took pencils and paper again to solve “The Night Owl Baby” case. The hands-on, inspired on this Reddit post, consisted on designing an infographic about the evolution of the sleeping patterns of a newborn. It was delicious to compare the results of the different groups; each of them used different resources and techniques and all ended up presenting excellent works of visual communication. A group of participants spent the last part of the unseminar discussing ways to improve their daily challenges/nightmares in visualization and helping each other to analyze their graphics with different eyes. Good job everyone!!
  
-![https://github.com/bubhub/BUB2/blob/master/photos_event/IMG_20170314_204034062.jpg]
+![](https://github.com/bubhub/BUB2/blob/master/photos_event/IMG_20170314_204034062.jpg)
 ![](https://github.com/bubhub/BUB2/blob/master/photos_event/IMG_20170314_204027723.jpg)
 ![](https://github.com/bubhub/BUB2/blob/master/photos_event/IMG_20170314_211114764.jpg)
 
