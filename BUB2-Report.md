@@ -35,4 +35,9 @@ And finally, the participants took pencils and paper again to solve “The Night
 ![](https://github.com/bubhub/BUB2/blob/master/photos_event/IMG_20170314_204027723.jpg)
 ![](https://github.com/bubhub/BUB2/blob/master/photos_event/IMG_20170314_211114764.jpg)
 
+The visualization they tried to replicate was the following:
+![](https://i.redditmedia.com/D5zXOxb2rRq271vPVIR0ysh2OGCZ67H-15nkhGrEJNI.jpg?w=768&s=ede81f37737ea7de8c21c220db1758c5)
+
+From Reddit: https://www.reddit.com/r/dataisbeautiful/comments/5l39mu/my_daughters_sleeping_patterns_for_the_first_4/
+
 Thank you all for joining us, really, it was great fun to meet you and to learn from your experiences. We’re looking forward to meet you in BUB#3... so stay tuned!!
