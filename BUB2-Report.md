@@ -29,7 +29,7 @@ Xavi has documented all the material he used in this repository: https://github.
  
 
  
-And finally, the participants took pencils and paper again to solve “The Night Owl Baby” case. The hands-on, inspired on this Reddit post, consisted on designing an infographic about the evolution of the sleeping patterns of a newborn. It was delicious to compare the results of the different groups; each of them used different resources and techniques and all ended up presenting excellent works of visual communication. A group of participants spent the last part of the unseminar discussing ways to improve their daily challenges/nightmares in visualization and helping each other to analyze their graphics with different eyes. Good job everyone!!
+And finally, the participants took pencils and paper again to solve “The Night Owl Baby” case. The hands-on, inspired on this ![Reddit](https://www.reddit.com/r/dataisbeautiful/comments/5l39mu/my_daughters_sleeping_patterns_for_the_first_4/) post, consisted on designing an infographic about the evolution of the sleeping patterns of a newborn. It was delicious to compare the results of the different groups; each of them used different resources and techniques and all ended up presenting excellent works of visual communication. A group of participants spent the last part of the unseminar discussing ways to improve their daily challenges/nightmares in visualization and helping each other to analyze their graphics with different eyes. Good job everyone!!
  
 ![](https://github.com/bubhub/BUB2/blob/master/photos_event/IMG_20170314_204034062.jpg)
 ![](https://github.com/bubhub/BUB2/blob/master/photos_event/IMG_20170314_204027723.jpg)
@@ -37,7 +37,5 @@ And finally, the participants took pencils and paper again to solve “The Night
 
 The visualization they tried to replicate was the following:
 ![](https://i.redditmedia.com/D5zXOxb2rRq271vPVIR0ysh2OGCZ67H-15nkhGrEJNI.jpg?w=768&s=ede81f37737ea7de8c21c220db1758c5)
-
-From Reddit: https://www.reddit.com/r/dataisbeautiful/comments/5l39mu/my_daughters_sleeping_patterns_for_the_first_4/
 
 Thank you all for joining us, really, it was great fun to meet you and to learn from your experiences. We’re looking forward to meet you in BUB#3... so stay tuned!!
