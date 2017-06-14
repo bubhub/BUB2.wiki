@@ -2,8 +2,11 @@ Hello dear bubbers! We have been absent for quite a while, but good things worth
 
 BUB#2 started with an icebreaker game that consisted on drawing  a pictionary of our study fields. For most of us, it had been a long time since we tried to draw something seriously, so the results were kinda... ‘heterogeneous’.
 
+
+
 Next, Xavi Blanch introduced us into the world of infography. He told us about the essentials of design and gave us very useful guides to be able to explain our story efficiently, to understand human perception and cognition for a more effective visual communication, and to make sure we succeed in the complex business of hotdogs cuisine! ;^D 
  
+![](https://github.com/bubhub/BUB2/blob/master/photos_event/IMG-20170315-WA0001.jpg)
 
 You will be able to come back to Xavi’s presentation as many times as you need through this link: https://github.com/bubhub/BUB2/blob/master/xaviblanch_presentation.pdf
  
